@@ -93,7 +93,7 @@ npm install
 cp .env.example .env   # Optional: configure VITE_API_BASE_URL for backend sync
 ```
 
-### Backend Setup (Optional)
+### Backend Setup
 ```bash
 python -m venv backend/.venv
 
@@ -118,7 +118,7 @@ npm run dev
 ```
 Open `http://localhost:5173`.
 
-### Start the Backend (Optional)
+### Start the Backend
 ```bash
 # Windows
 backend\.venv\Scripts\uvicorn.exe app.main:app --app-dir backend --reload --port 8000
